@@ -1,0 +1,19 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "documents": 1001,
+  "passages": 2001,
+  "okf_parsing_seconds": 1.4579,
+  "indexing_seconds": 0.0756,
+  "workers": 100,
+  "requests": 1000,
+  "correct_source_and_exception_context": 1000,
+  "elapsed_seconds": 1.3163,
+  "requests_per_second": 759.73,
+  "latency_ms": {
+    "p50": 112.339,
+    "p95": 213.045,
+    "max": 347.897
+  },
+  "limits": "Synthetic lexical queries, warm cache, one local process. No HTTP, auth, model calls, network, ingestion contention, or production traffic. Not a customer SLA."
+}

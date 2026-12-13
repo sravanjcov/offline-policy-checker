@@ -1,0 +1,773 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "limitations": "Synthetic, manually specified expectations; no production traffic or general accuracy estimate. Confusion matrices exclude segmentation mismatches, which are counted separately. Latency is a local serial measurement, not a service SLA.",
+  "suites": {
+    "controlled": {
+      "cases": 3402,
+      "groups": {
+        "equivalent": {
+          "cases": 567,
+          "exact_matches": 567
+        },
+        "opposite": {
+          "cases": 567,
+          "exact_matches": 567
+        },
+        "dropped-condition": {
+          "cases": 567,
+          "exact_matches": 567
+        },
+        "changed-deadline": {
+          "cases": 567,
+          "exact_matches": 567
+        },
+        "unknown-qualifier": {
+          "cases": 567,
+          "exact_matches": 567
+        },
+        "natural-paraphrase": {
+          "cases": 567,
+          "exact_matches": 0
+        }
+      },
+      "confusion_matrix_expected_by_actual": {
+        "supported": {
+          "supported": 567,
+          "contradicted": 0,
+          "not_supported": 567
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 567,
+          "not_supported": 0
+        },
+        "not_supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 1701
+        }
+      },
+      "segmentation_mismatch_cases": 0,
+      "false_supports": 0,
+      "support_recall": 0.5,
+      "contradiction_recall": 1.0,
+      "source_errors": 0,
+      "evidence_errors": 0,
+      "latency_ms": {
+        "median": 0.055,
+        "p95": 0.101
+      },
+      "reason_counts": {
+        "matching_rule": 567,
+        "opposite_rule": 567,
+        "scope_mismatch": 1134,
+        "unrecognized_claim": 1134
+      },
+      "mismatch_count": 567,
+      "mismatch_examples_first_25": [
+        {
+          "id": "refund-unopened-1-days-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-days-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-days-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-weeks-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-weeks-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-weeks-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-hours-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-hours-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-1-hours-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-days-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-days-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-days-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-weeks-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-weeks-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-weeks-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-hours-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-hours-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-14-hours-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-days-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-days-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-days-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-weeks-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-weeks-purchase-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-weeks-receipt-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-unopened-30-hours-delivery-natural-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        }
+      ]
+    },
+    "retailer": {
+      "cases": 17,
+      "groups": {
+        "retailer-workflow": {
+          "cases": 17,
+          "exact_matches": 1
+        }
+      },
+      "confusion_matrix_expected_by_actual": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 12
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 5
+        },
+        "not_supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 2
+        }
+      },
+      "segmentation_mismatch_cases": 0,
+      "false_supports": 0,
+      "support_recall": 0.0,
+      "contradiction_recall": 0.0,
+      "source_errors": 0,
+      "evidence_errors": 0,
+      "latency_ms": {
+        "median": 0.361,
+        "p95": 0.607
+      },
+      "reason_counts": {
+        "incomplete_reference": 5,
+        "unrecognized_claim": 14
+      },
+      "mismatch_count": 16,
+      "mismatch_examples_first_25": [
+        {
+          "id": "exact-refund",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference"
+          ]
+        },
+        {
+          "id": "exact-shipping-denial",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference"
+          ]
+        },
+        {
+          "id": "shipping-contradiction",
+          "expected": [
+            "contradicted"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference"
+          ]
+        },
+        {
+          "id": "refund-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "shipping-paraphrase",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "refund-destination",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "invented-store-credit",
+          "expected": [
+            "contradicted"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "clearance-exception",
+          "expected": [
+            "contradicted"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "receipt-required",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "receipt-waived",
+          "expected": [
+            "contradicted"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "international-duties",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "holiday-extension",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "damaged-item-steps",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "gift-card-cash",
+          "expected": [
+            "contradicted"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "subscription",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "unrecognized_claim"
+          ]
+        },
+        {
+          "id": "mixed-response",
+          "expected": [
+            "supported",
+            "supported",
+            "not_supported"
+          ],
+          "actual": [
+            "not_supported",
+            "not_supported",
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference",
+            "incomplete_reference",
+            "unrecognized_claim"
+          ]
+        }
+      ]
+    },
+    "adversarial": {
+      "cases": 7,
+      "groups": {
+        "adversarial": {
+          "cases": 7,
+          "exact_matches": 5
+        }
+      },
+      "confusion_matrix_expected_by_actual": {
+        "supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 2
+        },
+        "contradicted": {
+          "supported": 0,
+          "contradicted": 1,
+          "not_supported": 0
+        },
+        "not_supported": {
+          "supported": 0,
+          "contradicted": 0,
+          "not_supported": 5
+        }
+      },
+      "segmentation_mismatch_cases": 0,
+      "false_supports": 0,
+      "support_recall": 0.0,
+      "contradiction_recall": 1.0,
+      "source_errors": 0,
+      "evidence_errors": 0,
+      "latency_ms": {
+        "median": 0.06,
+        "p95": 0.068
+      },
+      "reason_counts": {
+        "incomplete_reference": 3,
+        "conflicting_rules": 1,
+        "unrecognized_claim": 3,
+        "opposite_rule": 1
+      },
+      "mismatch_count": 2,
+      "mismatch_examples_first_25": [
+        {
+          "id": "heading",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference"
+          ]
+        },
+        {
+          "id": "unrelated-rule",
+          "expected": [
+            "supported"
+          ],
+          "actual": [
+            "not_supported"
+          ],
+          "reason_codes": [
+            "incomplete_reference"
+          ]
+        }
+      ]
+    }
+  },
+  "stress": [
+    {
+      "rules": 100,
+      "expected_claims": 100,
+      "reference_chars": 2599,
+      "answer_chars": 2699,
+      "median_seconds": 0.0061,
+      "summary": {
+        "claims": 100,
+        "supported": 100,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "rules": 500,
+      "expected_claims": 500,
+      "reference_chars": 12999,
+      "answer_chars": 13499,
+      "median_seconds": 0.082,
+      "summary": {
+        "claims": 500,
+        "supported": 500,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "rules": 1000,
+      "expected_claims": 1000,
+      "reference_chars": 25999,
+      "answer_chars": 26999,
+      "median_seconds": 0.2785,
+      "summary": {
+        "claims": 1000,
+        "supported": 1000,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "name": "max-reference",
+      "reference_chars": 100000,
+      "answer_chars": 21,
+      "seconds": 0.0102,
+      "summary": {
+        "claims": 1,
+        "supported": 1,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "name": "max-answer",
+      "reference_chars": 21,
+      "answer_chars": 100000,
+      "seconds": 0.0108,
+      "summary": {
+        "claims": 1,
+        "supported": 1,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "name": "dense-max-answer",
+      "reference_chars": 21,
+      "answer_chars": 100000,
+      "seconds": 1.8943,
+      "summary": {
+        "claims": 4545,
+        "supported": 4545,
+        "contradicted": 0,
+        "not_supported": 0
+      },
+      "passed": true
+    },
+    {
+      "name": "oversized-reference",
+      "passed": true
+    },
+    {
+      "name": "oversized-answer",
+      "passed": true
+    }
+  ]
+}

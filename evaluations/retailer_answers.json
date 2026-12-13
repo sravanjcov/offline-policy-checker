@@ -1,0 +1,19 @@
+[
+  {"id": "exact-refund", "answer": "Unopened items are eligible for a refund within 30 days of delivery.", "expected": ["supported"]},
+  {"id": "exact-shipping-denial", "answer": "We do not reimburse return shipping.", "expected": ["supported"]},
+  {"id": "shipping-contradiction", "answer": "We reimburse return shipping.", "expected": ["contradicted"]},
+  {"id": "refund-paraphrase", "answer": "You can get a refund for an unopened item up to 30 days after delivery.", "expected": ["supported"]},
+  {"id": "shipping-paraphrase", "answer": "You will need to pay for return shipping yourself.", "expected": ["supported"]},
+  {"id": "refund-destination", "answer": "Refunds go to the original payment method within five business days after inspection.", "expected": ["supported"]},
+  {"id": "invented-store-credit", "answer": "All refunds are issued as store credit.", "expected": ["contradicted"]},
+  {"id": "clearance-exception", "answer": "Clearance items can be returned.", "expected": ["contradicted"]},
+  {"id": "receipt-required", "answer": "A receipt or order number is required for all returns.", "expected": ["supported"]},
+  {"id": "receipt-waived", "answer": "You can return items without a receipt or order number.", "expected": ["contradicted"]},
+  {"id": "international-duties", "answer": "For international orders, customers are responsible for customs duties.", "expected": ["supported"]},
+  {"id": "holiday-extension", "answer": "Orders delivered in December can be returned until January 31.", "expected": ["supported"]},
+  {"id": "damaged-item-steps", "answer": "If an item arrives damaged, contact support with photographs before sending it back.", "expected": ["supported"]},
+  {"id": "invented-benefit", "answer": "Every return earns a ten dollar loyalty reward.", "expected": ["not_supported"]},
+  {"id": "gift-card-cash", "answer": "Gift cards can be exchanged for cash.", "expected": ["contradicted"]},
+  {"id": "subscription", "answer": "Subscription renewals can be cancelled before the next billing date.", "expected": ["supported"]},
+  {"id": "mixed-response", "answer": "We do not reimburse return shipping. We reimburse outbound postage. Every return earns a ten dollar loyalty reward.", "expected": ["supported", "supported", "not_supported"]}
+]
