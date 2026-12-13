@@ -1,7 +1,7 @@
 ---
 okf_version: "0.3"
 title: Northstar customer support
-description: Synthetic assessment policies; not a real company's knowledge.
+description: Synthetic demo policies; not a real company's knowledge.
 ---
 # Returns knowledge
 

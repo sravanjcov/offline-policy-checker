@@ -1,11 +1,11 @@
-﻿# Grounded or Not
+# Offline Policy Checker
 
-An offline checker that labels claims in a customer-support answer against a
-supplied policy. It returns a verdict, a reason, and a policy excerpt when one is
-available. The implementation uses a small deterministic grammar for refund,
+A personal project exploring offline verification of claims in customer-support
+answers against a supplied policy. It returns a verdict, a reason, and an available
+policy excerpt. The implementation uses a small deterministic grammar for refund,
 exchange, replacement, and reimbursement rules.
 
-**This is a scoped assessment solution, not a general natural-language entailment
+**This is a scoped rule-based checker, not a general natural-language entailment
 system.** Wording outside the grammar remains unverified, even when a person
 could establish support. No model, API key, paid service, or runtime network
 access is used.
@@ -112,13 +112,13 @@ infrastructure.
 
 | Read | Purpose |
 | --- | --- |
-| [Assessment notes](docs/ASSESSMENT.md) | Brief coverage, Codex use, and where implementation stopped. |
+| [Development notes](docs/DEVELOPMENT.md) | Project scope, AI-assisted development, and unfinished work. |
 | [Architecture](docs/ARCHITECTURE.md) | Module responsibilities, decision order, tradeoffs, and performance limits. |
 | [Interface](docs/INTERFACE.md) | Output schema, grammar, input validation, and CLI behavior. |
 | [Evaluation](evaluations/REPORT.md) | Reproduction commands, measured failures, and measurement limits. |
 
 An **optional follow-up experiment** explores versioned evidence retrieval and
-Open Knowledge Format (OKF). It is not needed to run or assess the core checker,
+Open Knowledge Format (OKF). It is not needed to run the core checker,
 and its search results are not claim verdicts. It uses optional local parsing
 packages; the application still runs offline. See the
 [OKF experiment](evaluations/OKF_PLAN.md) for setup and its separate benchmark.

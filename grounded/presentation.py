@@ -15,7 +15,7 @@ def render(report: dict, title: str = "Policy check") -> str:
     summary = report["summary"]
     policy = report["policy"]
     claim_label = "claim" if summary["claims"] == 1 else "claims"
-    lines = [f"GROUNDED OR NOT | {title}", "=" * 64,
+    lines = [f"OFFLINE POLICY CHECKER | {title}", "=" * 64,
              f"{summary['claims']} {claim_label}  |  {summary['supported']} SUPPORTED  |  "
              f"{summary['contradicted']} CONTRADICTED  |  {summary['not_supported']} NOT SUPPORTED",
              f"Policy: {policy['recognized']}/{policy['passages']} passages recognized.", ""]

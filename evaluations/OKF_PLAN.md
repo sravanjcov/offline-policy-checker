@@ -1,16 +1,16 @@
 # Optional experiment: OKF evidence retrieval
 
 This follow-up experiment explores **Open Knowledge Format** and a local
-100-worker retrieval workload. It goes beyond the assessment's required scope
-and is not part of the core claim-verification path. This document separates
+100-worker retrieval workload. It is separate from the core claim-verification
+path. This document separates
 implemented retrieval from possible future customer-serving work.
 The runtime is **entirely offline**. No hosted model,
 remote embedding generation, external source fetching, or paid model request is
 part of this implementation. The existing deterministic verifier remains the
 verification runtime; unresolved natural-language claims continue to abstain.
-The assessment asks for the small checker, examples, and tests; see
-[assessment notes](../docs/ASSESSMENT.md). A 100-worker retrieval benchmark is
-not a requirement of the brief or evidence of production readiness.
+The core project comprises the checker, examples, and tests; see
+[development notes](../docs/DEVELOPMENT.md). The 100-worker retrieval benchmark
+does not establish production readiness.
 
 Google Cloud introduced OKF in June 2026. The current upstream specification is
 v0.3, now maintained at
@@ -61,7 +61,7 @@ python -m venv .venv
 ```
 
 The sample bundle contains three curated concepts and an original source asset.
-Its source is a **synthetic assessment fixture**, not a customer policy. Curation
+Its source is a **synthetic demo fixture**, not a customer policy. Curation
 currently covers refunds, exceptions, and shipping; other policy topics have not
 been converted. The source asset is preserved on disk, not automatically read as
 verified evidence or snapshotted into the search database.

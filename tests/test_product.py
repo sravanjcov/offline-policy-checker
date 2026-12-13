@@ -228,7 +228,7 @@ class ProductCliTests(unittest.TestCase):
     def test_version_and_help(self):
         version = self.run_cli("--version")
         self.assertEqual(version.returncode, 0)
-        self.assertIn("Grounded or Not", version.stdout)
+        self.assertIn("Offline Policy Checker", version.stdout)
         help_result = self.run_cli("check", "--help")
         self.assertEqual(help_result.returncode, 0)
         self.assertIn("--strict", help_result.stdout)

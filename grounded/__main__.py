@@ -24,8 +24,8 @@ def _read(path: Path) -> str:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
-        prog="grounded", description="Grounded or Not: verify support claims against a local policy.")
-    parser.add_argument("--version", action="version", version=f"Grounded or Not {__version__}")
+        prog="grounded", description="Offline Policy Checker: verify support claims against a local policy.")
+    parser.add_argument("--version", action="version", version=f"Offline Policy Checker {__version__}")
     commands = parser.add_subparsers(dest="command", required=True)
     demo = commands.add_parser("demo", help="Show the supported, unsupported, and mixed examples")
     file_check = commands.add_parser("check", help="Check UTF-8 reference and answer files")

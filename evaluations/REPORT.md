@@ -1,4 +1,4 @@
-# Assessment evaluation — 13 December 2026
+# Checker evaluation — 13 December 2026
 
 The current implementation is a working, conservative offline verifier for a
 small policy grammar. This evaluation does **not** establish readiness for general
@@ -12,18 +12,17 @@ followed by document-wide abstention. Input size alone is not the main obstacle.
 preserving source positions. The checker full-matches a few eligibility and
 reimbursement sentence patterns, compares conditions/deadlines/polarity, and
 attaches evidence. Unknown wording causes abstention. There is no model call,
-retrieval service, database, or deployed application in this repository.
+retrieval service, database, or deployed application in this verification path.
 
-This exploratory run preceded review against the assessment brief. Results
-evaluate the checker contract and a broader synthetic business scenario; they
-are not a rubric score. The brief mapping is in
-[assessment notes](../docs/ASSESSMENT.md). The verifier implementation was left
-unchanged by this evaluation.
+This exploratory run evaluates the checker contract and a broader synthetic
+business scenario. It is not an independent accuracy estimate. Project scope and
+development context are in [development notes](../docs/DEVELOPMENT.md). The
+verifier implementation was left unchanged by this evaluation.
 
 ## Reproduce
 
 ```sh
-python -m unittest discover -v
+python -m unittest tests.test_grounded tests.test_product -v
 python -m evaluations.run
 python -m grounded check --reference evaluations/retailer_policy.txt --answer evaluations/retailer_response.txt --json --report --strict
 ```
@@ -104,7 +103,7 @@ proof or a profiler result.
    simply discard unknown passages: exceptions can materially change a rule.
 2. **Natural paraphrases remain unsupported.** Every controlled `You can get ...`
    paraphrase abstained. Expand language coverage with paired positive and
-   restriction-changing examples if the assessment permits it.
+   restriction-changing examples before accepting them as equivalent.
 3. **Abstention hides useful contradiction signals.** The retailer policy clearly
    denies return-shipping reimbursement, yet the opposite claim gets
    `not_supported` because the document is only partly parsed. Consumers need to
@@ -113,8 +112,8 @@ proof or a profiler result.
    parsed subjects and precomputing line boundaries if size is a requirement.
    Reuse the measurements to establish whether an optimization actually helps.
 
-For an assessment submission, keep the scope explicit and include this honest
-evaluation. For a broader product, first add policy scope and exception handling,
+The current project needs explicit scope and reproducible evaluation. For a
+broader product, first add policy scope and exception handling,
 then measure useful coverage and false support on a separately labeled, held-out
 set of realistic responses. Add deployment and concurrent-load testing only when
 a service exists. Expanding infrastructure alone will not solve the measured

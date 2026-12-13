@@ -4,7 +4,7 @@ title: Refund eligibility
 description: Refund conditions for ordinary purchases.
 tags: [returns, refunds]
 status: stable
-generated: {by: "process:assessment-fixture", at: "2026-12-13T00:00:00Z"}
+generated: {by: "process:demo-fixture", at: "2026-12-13T00:00:00Z"}
 sources:
   - id: returns-policy
     resource: /references/retailer-policy.txt
