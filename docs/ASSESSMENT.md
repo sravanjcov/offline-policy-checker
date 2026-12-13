@@ -56,6 +56,7 @@ broader evaluation's failure cases are linked from the README.
 
 The application uses synthetic fixtures, and runtime databases, virtual
 environments, bytecode, and common credential files are excluded from Git.
-Publishing still requires choosing the public repository destination. Repository
-visibility and the final pushed contents must be checked at publication time;
-documentation alone does not establish that a repository has been published.
+The public submission is
+[sravanjcov/grounded-or-not](https://github.com/sravanjcov/grounded-or-not), on
+the `main` branch. Local environments and generated databases are not part of
+the committed submission.
